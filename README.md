@@ -1,14 +1,14 @@
 
 <div align="center">
 
-```
+<pre>
 ███████╗███████╗ ██████╗██╗   ██╗██████╗ ███████╗    ██╗████████╗
 ██╔════╝██╔════╝██╔════╝██║   ██║██╔══██╗██╔════╝    ██║╚══██╔══╝
 ███████╗█████╗  ██║     ██║   ██║██████╔╝█████╗      ██║   ██║   
 ╚════██║██╔══╝  ██║     ██║   ██║██╔══██╗██╔══╝      ██║   ██║   
 ███████║███████╗╚██████╗╚██████╔╝██║  ██║███████╗    ██║   ██║   
 ╚══════╝╚══════╝ ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝    ╚═╝   ╚═╝  
-```
+</pre>
 
 **A gamified cybersecurity awareness platform for students.**  
 Learn to spot real threats through guided simulations, hands-on challenges, and instant feedback.
@@ -17,7 +17,7 @@ Learn to spot real threats through guided simulations, hands-on challenges, and 
 ![Flask](https://img.shields.io/badge/Flask-3.1-3d7a3d?style=for-the-badge&logo=flask&logoColor=white&labelColor=0d0d0d)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-3d7a3d?style=for-the-badge&logo=mongodb&logoColor=white&labelColor=0d0d0d)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-3d7a3d?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0d0d0d)
-![Render](https://img.shields.io/badge/Deployed_on-Render-3d7a3d?style=for-the-badge&logo=render&logoColor=white&labelColor=0d0d0d)
+[![Render](https://img.shields.io/badge/Deployed_on-Render-3d7a3d?style=for-the-badge&logo=render&logoColor=white&labelColor=0d0d0d)](https://secure-it.onrender.com)
 
 </div>
 
